@@ -1,0 +1,338 @@
+[
+ {
+  "linea": "arabes",
+  "marca": "Lattafa",
+  "slug": "lattafa",
+  "cantidad": 142
+ },
+ {
+  "linea": "arabes",
+  "marca": "Afnan",
+  "slug": "afnan",
+  "cantidad": 31
+ },
+ {
+  "linea": "arabes",
+  "marca": "Armaf",
+  "slug": "armaf",
+  "cantidad": 76
+ },
+ {
+  "linea": "arabes",
+  "marca": "Al Haramain",
+  "slug": "al-haramain",
+  "cantidad": 51
+ },
+ {
+  "linea": "arabes",
+  "marca": "Bharara",
+  "slug": "bharara",
+  "cantidad": 34
+ },
+ {
+  "linea": "arabes",
+  "marca": "French Avenue",
+  "slug": "french-avenue",
+  "cantidad": 44
+ },
+ {
+  "linea": "arabes",
+  "marca": "Rayhaan",
+  "slug": "rayhaan",
+  "cantidad": 28
+ },
+ {
+  "linea": "arabes",
+  "marca": "Rasasi",
+  "slug": "rasasi",
+  "cantidad": 27
+ },
+ {
+  "linea": "arabes",
+  "marca": "Khadlaj",
+  "slug": "khadlaj",
+  "cantidad": 8
+ },
+ {
+  "linea": "arabes",
+  "marca": "Riiffs",
+  "slug": "riiffs",
+  "cantidad": 6
+ },
+ {
+  "linea": "arabes",
+  "marca": "Dumont",
+  "slug": "dumont",
+  "cantidad": 6
+ },
+ {
+  "linea": "arabes",
+  "marca": "Maison Asrar",
+  "slug": "maison-asrar",
+  "cantidad": 32
+ },
+ {
+  "linea": "arabes",
+  "marca": "Maison Alhambra",
+  "slug": "maison-alhambra",
+  "cantidad": 48
+ },
+ {
+  "linea": "arabes",
+  "marca": "Emper",
+  "slug": "emper",
+  "cantidad": 8
+ },
+ {
+  "linea": "arabes",
+  "marca": "Paris Corner",
+  "slug": "paris-corner",
+  "cantidad": 22
+ },
+ {
+  "linea": "arabes",
+  "marca": "Zimaya",
+  "slug": "zimaya",
+  "cantidad": 8
+ },
+ {
+  "linea": "arabes",
+  "marca": "Mykonos",
+  "slug": "mykonos",
+  "cantidad": 12
+ },
+ {
+  "linea": "arabes",
+  "marca": "Al Wataniah",
+  "slug": "al-wataniah",
+  "cantidad": 20
+ },
+ {
+  "linea": "arabes",
+  "marca": "Orientica",
+  "slug": "orientica",
+  "cantidad": 9
+ },
+ {
+  "linea": "arabes",
+  "marca": "Kits",
+  "slug": "kits",
+  "cantidad": 31
+ },
+ {
+  "linea": "disenador",
+  "marca": "Jo Milano",
+  "slug": "jo-milano",
+  "cantidad": 30
+ },
+ {
+  "linea": "disenador",
+  "marca": "Jean Paul Gaultier",
+  "slug": "jean-paul-gaultier",
+  "cantidad": 32
+ },
+ {
+  "linea": "disenador",
+  "marca": "Valentino",
+  "slug": "valentino",
+  "cantidad": 17
+ },
+ {
+  "linea": "disenador",
+  "marca": "Versace",
+  "slug": "versace",
+  "cantidad": 26
+ },
+ {
+  "linea": "disenador",
+  "marca": "Christian Dior",
+  "slug": "christian-dior",
+  "cantidad": 28
+ },
+ {
+  "linea": "disenador",
+  "marca": "Giorgio Armani",
+  "slug": "giorgio-armani",
+  "cantidad": 24
+ },
+ {
+  "linea": "disenador",
+  "marca": "Burberry",
+  "slug": "burberry",
+  "cantidad": 15
+ },
+ {
+  "linea": "disenador",
+  "marca": "Cartier",
+  "slug": "cartier",
+  "cantidad": 11
+ },
+ {
+  "linea": "disenador",
+  "marca": "Acqua di Parma",
+  "slug": "acqua-di-parma",
+  "cantidad": 8
+ },
+ {
+  "linea": "disenador",
+  "marca": "Maison Margiela",
+  "slug": "maison-margiela",
+  "cantidad": 8
+ },
+ {
+  "linea": "disenador",
+  "marca": "Eter di Ba",
+  "slug": "eter-di-ba",
+  "cantidad": 3
+ },
+ {
+  "linea": "disenador",
+  "marca": "Cher",
+  "slug": "cher",
+  "cantidad": 3
+ },
+ {
+  "linea": "disenador",
+  "marca": "Bensimon",
+  "slug": "bensimon",
+  "cantidad": 4
+ },
+ {
+  "linea": "disenador",
+  "marca": "Antonio Banderas",
+  "slug": "antonio-banderas",
+  "cantidad": 4
+ },
+ {
+  "linea": "disenador",
+  "marca": "Paco Rabanne",
+  "slug": "paco-rabanne",
+  "cantidad": 34
+ },
+ {
+  "linea": "disenador",
+  "marca": "Yves Saint Laurent",
+  "slug": "yves-saint-laurent",
+  "cantidad": 20
+ },
+ {
+  "linea": "disenador",
+  "marca": "Azzaro",
+  "slug": "azzaro",
+  "cantidad": 13
+ },
+ {
+  "linea": "disenador",
+  "marca": "Carolina Herrera",
+  "slug": "carolina-herrera",
+  "cantidad": 30
+ },
+ {
+  "linea": "disenador",
+  "marca": "Xerjoff",
+  "slug": "xerjoff",
+  "cantidad": 44
+ },
+ {
+  "linea": "disenador",
+  "marca": "Givenchy",
+  "slug": "givenchy",
+  "cantidad": 10
+ },
+ {
+  "linea": "disenador",
+  "marca": "Tom Ford",
+  "slug": "tom-ford",
+  "cantidad": 22
+ },
+ {
+  "linea": "disenador",
+  "marca": "Creed",
+  "slug": "creed",
+  "cantidad": 14
+ },
+ {
+  "linea": "disenador",
+  "marca": "Bvlgari",
+  "slug": "bvlgari",
+  "cantidad": 10
+ },
+ {
+  "linea": "disenador",
+  "marca": "Initio",
+  "slug": "initio",
+  "cantidad": 13
+ },
+ {
+  "linea": "disenador",
+  "marca": "Parfums de Marly",
+  "slug": "parfums-de-marly",
+  "cantidad": 25
+ },
+ {
+  "linea": "disenador",
+  "marca": "Mancera",
+  "slug": "mancera",
+  "cantidad": 10
+ },
+ {
+  "linea": "disenador",
+  "marca": "Montale",
+  "slug": "montale",
+  "cantidad": 17
+ },
+ {
+  "linea": "disenador",
+  "marca": "Lancome",
+  "slug": "lancome",
+  "cantidad": 5
+ },
+ {
+  "linea": "disenador",
+  "marca": "Montblanc",
+  "slug": "montblanc",
+  "cantidad": 8
+ },
+ {
+  "linea": "disenador",
+  "marca": "Hugo Boss",
+  "slug": "hugo-boss",
+  "cantidad": 18
+ },
+ {
+  "linea": "disenador",
+  "marca": "Ralph Lauren",
+  "slug": "ralph-lauren",
+  "cantidad": 7
+ },
+ {
+  "linea": "disenador",
+  "marca": "Jimmy Choo",
+  "slug": "jimmy-choo",
+  "cantidad": 4
+ },
+ {
+  "linea": "disenador",
+  "marca": "Viktor & Rolf",
+  "slug": "viktor-rolf",
+  "cantidad": 4
+ },
+ {
+  "linea": "disenador",
+  "marca": "Calvin Klein",
+  "slug": "calvin-klein",
+  "cantidad": 8
+ },
+ {
+  "linea": "disenador",
+  "marca": "Mugler",
+  "slug": "mugler",
+  "cantidad": 7
+ },
+ {
+  "linea": "disenador",
+  "marca": "Moschino",
+  "slug": "moschino",
+  "cantidad": 5
+ }
+]
